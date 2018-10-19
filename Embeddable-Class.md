@@ -1,6 +1,6 @@
 **@Embeddable** is an annotation that we replace **@Entity** with it in case if we don't want to create a table in database.
 
-For our example we use **@Embeddable** annotation with the **Contact** class and **Adresse** class that we implement in the User class ( for Adresse class its a colletion we will see how to insert a collection in habernite in the next example, for now we will take only Contact class for our example ).
+For our example we use **@Embeddable** annotation with the **Contact** class and **Adresse** class in the User class ( for Adresse class its a collection we will see how to insert a collection in habernite in the next example, for now we will take only Contact class for our example ).
 
 In the ****User**** class we create a propertie Contact `private Contact contact;`
 
