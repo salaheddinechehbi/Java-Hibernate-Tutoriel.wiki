@@ -44,7 +44,7 @@ u.setService(services.get(1));
 
 **After saving the user thie how user table locks in the database. **
 
-
+![](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/images/ctt.PNG)
 
 [Contact Class ](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Contact.java)
 
