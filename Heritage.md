@@ -16,3 +16,5 @@ we use **Single_Table** to create one table belong to the super class and a new 
  
 [Class Personne : Super Class](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Personne.java)
 
+[Employe Class : sous-classe](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Employe.java)
+
