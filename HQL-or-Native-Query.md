@@ -3,6 +3,7 @@
 `//How To use HQL Hibernate Query Language
 
         session.beginTransaction();
+
         Query query = session.createQuery("From Employe");
         query.setMaxResults(3);
         query.setFirstResult(2);//Start from
@@ -13,8 +14,9 @@
         
         Query query = session.createQuery("From Employe where id=:idd");
         query.setParameter("idd", 4);
-        query.setParameter(0, value);//In casewe have use ? instead of :id in parameter 
-        List<Employe> employe = query.list();       
+        query.setParameter(0, value);//In case we have use ? instead of :id in parameter
+        List<Employe> employe = query.list(); 
+      
         session.getTransaction().commit();
         session.close();
         System.out.println(""+employe.size());`
