@@ -42,7 +42,7 @@ u.setService(services.get(1));
         session.close();
         for(Users uu : users){System.out.println(""+uu.getNom());} `
 
-**After saving the user thie how user table locks in the database. **
+****After saving the user thie how user table locks in the database ****
 
 ![](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/images/ctt.PNG)
 
