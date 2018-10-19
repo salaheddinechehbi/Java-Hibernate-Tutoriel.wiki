@@ -1,4 +1,4 @@
-This is hw we insert date in database or make a test with it 
+This is how we insert date in database or make a test with it 
 
        `SimpleDateFormat format = new SimpleDateFormat("yyyy-MM-dd");
 
