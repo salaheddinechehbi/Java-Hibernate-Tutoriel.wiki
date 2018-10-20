@@ -1,5 +1,5 @@
 # Heritage with hibernate
-To use heritage wit hibernate we have to add an annotation in the super class to informe hibernate that we will extends some classes from this class and to do that we use anntation : **@Inheritance** before the class.
+To use heritage with hibernate we have to add an annotation in the super class to informe hibernate that we will extends some classes from this class and to do that we use anntation : **@Inheritance** before the class.
 
 This annotation has some attribut thas we use to define the type of heritage that we want to generite in the database.
 
