@@ -16,7 +16,7 @@
 
 Check [Employe Class](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Employe.java)
 
-### To call those Named Query 
+### To call those Named Queries 
 
 //@NamedQueries getAll + By Date + Between Date
 
