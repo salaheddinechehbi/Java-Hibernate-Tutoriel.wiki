@@ -8,7 +8,7 @@ there is 3 annotations :
 
 Check Mapping between [User](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Users.java) And [Voiture](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Voiture.java)
 
-This is mean tha one car belong to one personne and one has only one car.
+This is mean tha one car belong to one personne and one user has only one car.
 
 * @ManyToOne
 
@@ -20,7 +20,7 @@ This is mean that a service contain many users and in this case a user belong to
 
 Check Mapping between [Projet](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Projet.java) And [Phase](https://github.com/salaheddinechehbi/Java-Hibernate-Tutoriel/blob/master/src/ch/salah/classes/Phase.java)
 
-This is mean that a Project contain many users and in this case a Phase belong to one service.
+This is mean that a Project contain many phases and in this case a Phase belong to one project.
 
 //@OneToMany(mappedBy = "projet",fetch = FetchType.EAGER,cascade = CascadeType.PERSIST)
 
